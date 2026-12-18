@@ -15,6 +15,14 @@ pip install -r requirements.txt
 
 ## 2. 데이터
 
+GitHub: https://github.com/gayounglee-0417/gayounglee_finalproject
+
+공개 영상 출처 (유튜브 쇼츠, 동작 구간만 잘라서 사용):
+- https://youtube.com/shorts/hoVJeMcSeto
+- https://youtube.com/shorts/8QmJoyq8WQY
+- https://youtube.com/shorts/RjA9OxfG5nI
+- https://youtube.com/shorts/FQKf-ge5eZU
+
 | 구분 | 폴더 | 내용 | 클래스당 |
 |---|---|---|---|
 | 학습 | `data/raw_keypoints/<클래스>/` | 공개 영상 4명(A~D) + 본인 복도 촬영 | L 6, 크림치즈 5, 크리스크로스 6 |
