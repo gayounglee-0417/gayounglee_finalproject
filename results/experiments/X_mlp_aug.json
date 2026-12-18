@@ -1,0 +1,673 @@
+{
+ "args": {
+  "name": "X_mlp_aug",
+  "preprocess": "upright",
+  "resample": true,
+  "mirror": true,
+  "aug": 20,
+  "stride": 15,
+  "model": "mlp",
+  "epochs": 30,
+  "seeds": 5
+ },
+ "seeds": [
+  {
+   "seed": 0,
+   "acc": 0.9166666666666666,
+   "preds": {
+    "A_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.998,
+      0.001,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "A_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "A_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.001,
+      0.211,
+      0.788
+     ],
+     "n_train": 378
+    },
+    "B_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "B_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "B_crisscross": {
+     "label": 2,
+     "pred": 0,
+     "prob": [
+      0.756,
+      0.0,
+      0.243
+     ],
+     "n_train": 378
+    },
+    "C_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.998,
+      0.002,
+      0.001
+     ],
+     "n_train": 378
+    },
+    "C_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.001,
+      0.999,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "C_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "n_train": 378
+    },
+    "D_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.933,
+      0.0,
+      0.067
+     ],
+     "n_train": 378
+    },
+    "D_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.002,
+      0.796,
+      0.202
+     ],
+     "n_train": 378
+    },
+    "D_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "n_train": 378
+    }
+   }
+  },
+  {
+   "seed": 1,
+   "acc": 0.9166666666666666,
+   "preds": {
+    "A_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.998,
+      0.001,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "A_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "A_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.001,
+      0.118,
+      0.881
+     ],
+     "n_train": 378
+    },
+    "B_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "B_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "B_crisscross": {
+     "label": 2,
+     "pred": 0,
+     "prob": [
+      0.757,
+      0.0,
+      0.243
+     ],
+     "n_train": 378
+    },
+    "C_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.998,
+      0.001,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "C_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.001,
+      0.999,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "C_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "n_train": 378
+    },
+    "D_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.987,
+      0.0,
+      0.013
+     ],
+     "n_train": 378
+    },
+    "D_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.0,
+      0.886,
+      0.114
+     ],
+     "n_train": 378
+    },
+    "D_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "n_train": 378
+    }
+   }
+  },
+  {
+   "seed": 2,
+   "acc": 0.9166666666666666,
+   "preds": {
+    "A_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.998,
+      0.002,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "A_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "A_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.001,
+      0.247,
+      0.751
+     ],
+     "n_train": 378
+    },
+    "B_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "B_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "B_crisscross": {
+     "label": 2,
+     "pred": 0,
+     "prob": [
+      0.857,
+      0.0,
+      0.143
+     ],
+     "n_train": 378
+    },
+    "C_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "C_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "C_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "n_train": 378
+    },
+    "D_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.993,
+      0.0,
+      0.007
+     ],
+     "n_train": 378
+    },
+    "D_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.001,
+      0.914,
+      0.085
+     ],
+     "n_train": 378
+    },
+    "D_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "n_train": 378
+    }
+   }
+  },
+  {
+   "seed": 3,
+   "acc": 0.9166666666666666,
+   "preds": {
+    "A_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.998,
+      0.002,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "A_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "A_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.001,
+      0.069,
+      0.93
+     ],
+     "n_train": 378
+    },
+    "B_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "B_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.001,
+      0.999,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "B_crisscross": {
+     "label": 2,
+     "pred": 0,
+     "prob": [
+      0.802,
+      0.0,
+      0.197
+     ],
+     "n_train": 378
+    },
+    "C_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.998,
+      0.002,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "C_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.001,
+      0.999,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "C_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "n_train": 378
+    },
+    "D_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.993,
+      0.0,
+      0.007
+     ],
+     "n_train": 378
+    },
+    "D_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.001,
+      0.76,
+      0.239
+     ],
+     "n_train": 378
+    },
+    "D_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "n_train": 378
+    }
+   }
+  },
+  {
+   "seed": 4,
+   "acc": 0.9166666666666666,
+   "preds": {
+    "A_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.998,
+      0.002,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "A_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "A_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.001,
+      0.142,
+      0.856
+     ],
+     "n_train": 378
+    },
+    "B_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "B_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "B_crisscross": {
+     "label": 2,
+     "pred": 0,
+     "prob": [
+      0.796,
+      0.0,
+      0.204
+     ],
+     "n_train": 378
+    },
+    "C_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.999,
+      0.001,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "C_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.001,
+      0.999,
+      0.0
+     ],
+     "n_train": 378
+    },
+    "C_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "n_train": 378
+    },
+    "D_L": {
+     "label": 0,
+     "pred": 0,
+     "prob": [
+      0.99,
+      0.0,
+      0.01
+     ],
+     "n_train": 378
+    },
+    "D_creamcheese": {
+     "label": 1,
+     "pred": 1,
+     "prob": [
+      0.0,
+      0.861,
+      0.139
+     ],
+     "n_train": 378
+    },
+    "D_crisscross": {
+     "label": 2,
+     "pred": 2,
+     "prob": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "n_train": 378
+    }
+   }
+  }
+ ],
+ "mean": 0.9166666666666666,
+ "std": 0.0,
+ "confusion": [
+  [
+   20,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   20,
+   0,
+   0
+  ],
+  [
+   5,
+   0,
+   15,
+   0
+  ]
+ ],
+ "per_person": {
+  "A": 1.0,
+  "B": 0.6666666666666666,
+  "C": 1.0,
+  "D": 1.0
+ }
+}
